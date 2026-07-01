@@ -1,0 +1,11 @@
+{
+  "name": "dedok-trading-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:api": "pnpm --filter api dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
